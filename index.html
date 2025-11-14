@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turbo Racing</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo">Turbo Racing</div>
+    <nav class="d-flex align-items-center">
+      <ul class="nav-desktop">
+        <li style="display:inline-block"><a href="#historia">Historia</a></li>
+        <li style="display:inline-block"><a href="#categorias">Categorías</a></li>
+        <li style="display:inline-block"><a href="#pilotos">Pilotos</a></li>
+      </ul>
+      <div class="login-container ms-3">
+        <button id="loginBtn" class="btns btn-red login-btn"><span
+            style="width:18px;height:18px;background:#fff;border-radius:50%;display:inline-block;margin-right:.5rem"></span>Iniciar
+          Sesión</button>
+        <div id="loginMenu" class="login-menu" aria-hidden="true">
+          <h3>Bienvenido</h3>
+          <form id="loginForm" class="d-grid">
+            <input id="email" class="form-control mb-2" type="text" placeholder="tu@email.com" required>
+            <input id="password" class="form-control mb-2" type="password" placeholder="••••••••" required>
+            <div class="d-flex justify-content-between align-items-center mb-2">
+              <label class="form-check-label"><input id="remember" class="me-2" type="checkbox">Recordarme</label>
+              <a href="#" style="color:#ff2e2e;text-decoration:none">¿Olvidaste tu contraseña?</a>
+            </div>
+            <button class="submit-btn btn" type="submit">Iniciar Sesión</button>
+          </form>
+          <div style="text-align:center;color:#9b9b9b;margin:.6rem 0">o</div>
+          <div style="text-align:center;color:#ddd;font-size:.9rem">¿No tienes cuenta? <a href="#"
+              style="color:#ff2e2e;font-weight:800">Regístrate aquí</a></div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>La pasión por el automovilismo</h1>
+    </section>
+
+    <section id="historia" class="section">
+      <div class="about-grid">
+        <img src="img/bmw.jpg" alt="Historia del automovilismo">
+        <div>
+          <h2 style="color:#ff2e2e;margin-bottom:.6rem">El Automovilismo</h2>
+          <p>El automovilismo es uno de los deportes más apasionantes y tecnológicos del mundo. Nació a finales del
+            siglo XIX con las primeras competencias entre fabricantes de autos y rápidamente se convirtió en un fenómeno
+            global.</p>
+          <p>Hoy en día existen múltiples disciplinas: desde la <strong>Fórmula 1</strong>, considerada la máxima
+            categoría del deporte motor, hasta los campeonatos de <strong>resistencia</strong>,
+            <strong>turismos</strong> y <strong>rally</strong>.</p>
+          <p>Más allá de la velocidad, el automovilismo impulsa la innovación tecnológica que luego llega a los autos de
+            calle, convirtiéndolo en un motor de progreso para toda la industria automotriz.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="categorias" class="categories-section">
+      <h2>Categorías del Automovilismo</h2>
+      <div class="category-slider">
+        <div id="categoriesSlider" class="inner">
+          <div class="category-slide">
+            <div class="bg" style="background-image:url('img/principal/f1.jpg')"></div>
+            <div class="category-content">
+              <h3>Fórmula 1</h3>
+              <p>La categoría reina del automovilismo. Monoplazas de última generación que alcanzan velocidades
+                superiores a 350 km/h en circuitos legendarios alrededor del mundo.</p>
+            </div>
+          </div>
+          <div class="category-slide">
+            <div class="bg" style="background-image:url('img/rally/rally.jpg')"></div>
+            <div class="category-content">
+              <h3>Rally</h3>
+              <p>La aventura sobre ruedas. Pilotos y copilotos enfrentan caminos de tierra, nieve y asfalto en
+                condiciones extremas donde cada segundo cuenta.</p>
+            </div>
+          </div>
+          <div class="category-slide">
+            <div class="bg" style="background-image:url('img/tc/TC-en-Termas.jpg')"></div>
+            <div class="category-content">
+              <h3>Turismo Carretera</h3>
+              <p>La categoría más antigua de Argentina, con autos icónicos y una gran tradición popular.</p>
+            </div>
+          </div>
+          <div class="category-slide">
+            <div class="bg" style="background-image:url('img/resistencia/resistencia2.jpg')"></div>
+            <div class="category-content">
+              <h3>Resistencia</h3>
+              <p>La prueba definitiva. Carreras de 6, 12 o 24 horas donde la fiabilidad mecánica y la resistencia humana
+                se llevan al límite absoluto.</p>
+            </div>
+          </div>
+        </div>
+        <div class="category-controls"><button class="btn-red" onclick="moveCategorySlider(-1)">‹</button><button
+            class="btn-red" onclick="moveCategorySlider(1)">›</button></div>
+      </div>
+    </section>
+
+    <section class="section bg-dark">
+      <h2 class="text-center" style="color:#ff2e2e;margin-bottom:24px">Momentos Icónicos del Automovilismo</h2>
+      <div class="moments-grid">
+        <div class="moment"><img src="img/fangio1957.jpg" alt="">
+          <div class="overlay">
+            <h5>Fangio en Nürburgring 1957</h5>
+            <p>Una de las remontadas más épicas de la historia, consolidando a Fangio como leyenda.</p>
+          </div>
+        </div>
+        <div class="moment"><img src="img/senna1984.jpg" alt="">
+          <div class="overlay">
+            <h5>Senna en Mónaco 1984</h5>
+            <p>Bajo la lluvia, Ayrton Senna demostró un talento sobrenatural en la Fórmula 1.</p>
+          </div>
+        </div>
+        <div class="moment"><img src="img/lemans.jpg" alt="">
+          <div class="overlay">
+            <h5>24 Horas de Le Mans</h5>
+            <p>La carrera de resistencia más famosa del mundo, donde la estrategia y la fiabilidad son claves.</p>
+          </div>
+        </div>
+        <div class="moment"><img src="img/f12021.jpg" alt="">
+          <div class="overlay">
+            <h5>Verstappen 2021</h5>
+            <p>Un final de campeonato inolvidable en Abu Dhabi que cambió la historia reciente de la F1.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pilotos" class="section drivers-section">
+      <h2 style="color:#dc143c;text-align:center;margin-bottom:28px">Pilotos Legendarios</h2>
+      <div style="overflow:hidden">
+        <div id="driversContainer" class="drivers-container">
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/formula1/ayrtonsenna.jpg')"></div>
+            <div class="driver-info">
+              <h3>Ayrton Senna</h3>
+              <p><strong>Nacionalidad:</strong> Brasil</p>
+              <p><strong>Títulos:</strong> 3 Mundiales</p>
+              <p><strong>Victorias:</strong> 41 GP</p>
+              <p>Considerado el mejor de todos los tiempos por su velocidad y pasión.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/formula1/michaelschumacher.jpg')"></div>
+            <div class="driver-info">
+              <h3>Michael Schumacher</h3>
+              <p><strong>Nacionalidad:</strong> Alemania</p>
+              <p><strong>Títulos:</strong> 7 Mundiales</p>
+              <p><strong>Victorias:</strong> 91 GP</p>
+              <p>El Kaiser alemán que redefinió la perfección en el automovilismo.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/formula1/hamilton.png')"></div>
+            <div class="driver-info">
+              <h3>Lewis Hamilton</h3>
+              <p><strong>Nacionalidad:</strong> Reino Unido</p>
+              <p><strong>Títulos:</strong> 7 Mundiales</p>
+              <p><strong>Victorias:</strong> 103+ GP</p>
+              <p>El piloto más exitoso en victorias de la historia de la F1.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/formula1/fangio.jpg')"></div>
+            <div class="driver-info">
+              <h3>Juan Manuel Fangio</h3>
+              <p><strong>Nacionalidad:</strong> Argentina</p>
+              <p><strong>Títulos:</strong> 5 Mundiales</p>
+              <p><strong>Victorias:</strong> 24 GP</p>
+              <p>Leyenda argentina que dominó la era dorada del automovilismo.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/rally/loeb.jpg')"></div>
+            <div class="driver-info">
+              <h3>Sébastien Loeb</h3>
+              <p><strong>Nacionalidad:</strong> Francia</p>
+              <p><strong>Títulos:</strong> 9 Campeonatos WRC</p>
+              <p><strong>Victorias:</strong> 71</p>
+              <p>Dominó el WRC durante más de una década con Citroën.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/rally/ogier.jpg')"></div>
+            <div class="driver-info">
+              <h3>Sébastien Ogier</h3>
+              <p><strong>Nacionalidad:</strong> Francia</p>
+              <p><strong>Títulos:</strong> 8 Campeonatos WRC</p>
+              <p><strong>Victorias:</strong> 50</p>
+              <p>Otro francés leyenda del WRC, heredero del dominio de Loeb.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/tc/Juan-Maria-Traverso-retiro.jpg')"></div>
+            <div class="driver-info">
+              <h3>Juan María Traverso</h3>
+              <p><strong>Nacionalidad:</strong> Argentina</p>
+              <p><strong>Títulos:</strong> 6 veces Campeón de TC y 7 veces Campeón de TC2000</p>
+              <p>Apodado "El Flaco", uno de los íconos del automovilismo argentino.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/tc/ortelli.jpg')"></div>
+            <div class="driver-info">
+              <h3>Guillermo Ortelli</h3>
+              <p><strong>Nacionalidad:</strong> Argentina</p>
+              <p><strong>Títulos:</strong> 7 veces Campeón de TC y 9 veces Campeón de TC2000</p>
+              <p><strong>Victorias:</strong> 32</p>
+              <p>Piloto argentino, símbolo de Chevrolet en el TC.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/resistencia/kristensen.jpg')"></div>
+            <div class="driver-info">
+              <h3>Tom Kristensen</h3>
+              <p><strong>Nacionalidad:</strong> Dinamarca</p>
+              <p><strong>Títulos:</strong> 9 victorias en Le Mans</p>
+              <p>El mejor piloto en la historia de Le Mans.</p>
+            </div>
+          </div>
+          <div class="driver-card">
+            <div class="driver-image" style="background-image:url('img/resistencia/Jacky.jpg')"></div>
+            <div class="driver-info">
+              <h3>Jacky Ickx</h3>
+              <p><strong>Nacionalidad:</strong> Belgica</p>
+              <p><strong>Títulos:</strong> Ganó la mítica carrera 6 veces entre 1969 y 1982.</p>
+              <p>Considerado uno de los grandes maestros de las 24 Horas de Le Mans.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="controls"><button class="btn-red" onclick="moveDriverSlider(-1)">‹</button><button class="btn-red"
+          onclick="moveDriverSlider(1)">›</button></div>
+    </section>
+  </main>
+
+
+
+  <footer class="w-100  d-flex  align-items-center justify-content-center flex-wrap">
+    <p class="fs-5 px-3  pt-3">&copy; Turbo Racing 2025</p>
+    <p class="fs-5 px-3  pt-3">Contacto: 11 3320-7428</p>
+  </footer>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
+
+<!-- definicion de algoritmo, constante y variable
+definicion js (objets, arrays, strings, tipos de datos, operadores relacionales, aritmeticos y logicos, estructuras selectivas def y ej, uso estricto) -->
