@@ -9,11 +9,11 @@ loginBtn.addEventListener('click', e => {
 });
 
 // Cierra el menu si se hace click afuera del menu
-document.addEventListener('click', e => {
+/* document.addEventListener('click', e => {
   if (!loginMenu.contains(e.target) && !loginBtn.contains(e.target)) {
     loginMenu.classList.remove('active');
   }
-});
+}); */
 
 // Evita que un clic dentro del menú cierre el menú 
 loginMenu.addEventListener('click', e => e.stopPropagation());
